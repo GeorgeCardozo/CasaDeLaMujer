@@ -1,0 +1,6 @@
+{
+  "name": "Casa de la Mujer de Sibaté",
+  "description": "Un espacio seguro, productivo y de apoyo para el empoderamiento y bienestar de las mujeres en Sibaté y sus veredas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
